@@ -6,6 +6,8 @@ Hi, I’m Jamie an AI/Full-Stack Developer. Passionate about utilising my full s
 
 My current work consists of exactly this, building AI driven solutions to build value for the company. I spend my days cutting code, attending standups and trying to avoid long meatings. 
 
+View my <a href="https://jaorow.github.io/CV/CV.pdf">CV Here</a>
+
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=jaorow&theme=onedark&title=Commit,Followers)](https://github.com/ryo-ma/github-profile-trophy)
 
