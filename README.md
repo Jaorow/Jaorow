@@ -1,6 +1,6 @@
 <h1> Hey! Im Jamie <img src="https://tenor.com/view/chickenjoe-surfsup-chicken-gif-27609976.gif" width="60" height="60" /></h1>
 
-<h3> Welcome! I am an AI Developer at <a href="https://www.fonterra.com/nz/en.html">Fonterra</a> </h3>
+<h3> Welcome! I am an AI Developer at <a href="https://www.datacom.com">Datacom</a> </h3>
 
 Hi, I’m Jamie an AI/Full-Stack Developer. Passionate about utilising my full stack software development skills to work collaboratively with others (atypical of a computer scientist I know), engaging in effective communication, teamwork, and contributing to the success of agile development teams. 
 
