@@ -9,7 +9,7 @@ My current work consists of exactly this, building AI driven solutions to build 
 View my <a href="https://jaorow.github.io/CV/CV.pdf">CV Here</a>
 
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=jaorow&theme=onedark&title=Commit,Followers)](https://github.com/ryo-ma/github-profile-trophy)
+<!--[![trophy](https://github-profile-trophy.vercel.app/?username=jaorow&theme=onedark&title=Commit,Followers)](https://github.com/ryo-ma/github-profile-trophy)-->
 
 
 ## TECH STACK   💻
