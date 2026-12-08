@@ -19,7 +19,7 @@ View my <a href="https://jaorow.github.io/CV/CV.pdf">CV Here</a>
   </a>
 </p>
 
-<!-- [![My Skills](https://skillicons.dev/icons?i=py,flask,sqlite,java,git,js,html,css,react,materialui,c,cs,cpp,azure,dotnet,docker,raspberrypi,postman,md,linux&perline=12)](https://skillicons.dev) -->
+<!-- [![My Skills](https://skillicons.dev/icons?i=py,flask,sqlite,java,git,js,html,css,react,materialui,c,cs,cpp,azure,dotnet,docker,raspberrypi,postman,md,linux&perline=12)](https://skillicons.dev) 
 <p align="center">
   <a href="https://skillicons.dev">
    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jaorow&hide=jupyter%20notebook&show_icons=true&theme=transparent&locale=en&layout=compact&exclude_repo=stats220" alt="jaorow" />
@@ -29,7 +29,7 @@ View my <a href="https://jaorow.github.io/CV/CV.pdf">CV Here</a>
 <p align="center">
    This isnt even close to accurate <br/> as most of my repos are private <br/> but it looks pretty so i'll leave it here. 
 </p>
-
+-->
 <!---
 
 this is where find me content starts...
@@ -72,4 +72,4 @@ website when i have a good website (orthou there is a github website thingy so i
 <br/>
 <br/>
 <br/>
-↓ Dont mind these pined bad boys, there all quite out dated as all recent projects must be private. ↓
+↓ Dont mind these pined bad boys, there all quite out dated as all recent projects are private. ↓
